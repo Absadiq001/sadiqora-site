@@ -211,3 +211,30 @@ p { color: var(--body); max-width: 64ch }
 #check .actions { margin-top: 24px }
 .reset { background: transparent; border: 0; text-decoration: underline; padding: 10px }
 #suggestion { margin-top: 24px; padding: 20px; background: var(--cream); border-left: 4px solid var(--gold) }
+
+/* Exam Prep */
+#subjects h3 { margin-bottom: 6px }
+#timetable { gap: 18px }
+#timetable table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: clamp(.875rem, 1.5vw, 1rem) }
+#timetable th, #timetable td { border: 1px solid #817b6b; text-align: left; padding: 10px }
+#timetable th { background: var(--cream) }
+#timetable th:nth-child(1) { width: 18% }
+#timetable th:nth-child(2) { width: 14% }
+#timetable p:last-child { min-height: 64px; border-bottom: 1px solid #817b6b }
+@media screen and (max-width: 640px) {
+  #timetable { padding-inline: 12px }
+  #timetable th, #timetable td { padding: 6px 2px; font-size: clamp(.6875rem, 3vw, .875rem); text-align: center }
+  #timetable th span + span { display: none }
+  #timetable th:nth-child(1) { width: 14% }
+  #timetable th:nth-child(3) { width: 23% }
+  #timetable td { height: 40px }
+}
+@media print {
+  body:has(#timetable) { background: white; color: black; font-size: 11pt }
+  body:has(#timetable) > :not(main), main:has(#timetable) > :not(#timetable), #print { display: none }
+  #timetable { width: 100%; margin: 0; padding: 0; border: none; display: block }
+  #timetable p { color: black; margin: 12pt 0; max-width: none }
+  #timetable th, #timetable td { padding: 5pt; font-size: 10pt; border-color: black }
+  #timetable td { height: 15mm }
+  #timetable h2 { font-size: 21pt }
+}
