@@ -47,7 +47,6 @@ Vercel Web Analytics must be enabled in the project dashboard under **Analytics 
 
 ## Content TODOs
 
-- **TODO — Academic CV.** Supply the CV and verify degree status before adding academic qualifications, awards or outcomes. Earlier pages disagreed about the degree. The biography uses the owner’s brief.
 - **TODO — Video dates.** Add verified upload dates for the 11 existing videos and check the order of the four Sadiqora lessons against the channel.
 - **TODO — Exam Prep video.** Add the first verified video ID, title and description when available. The empty category stays visible with a topic suggestion option.
 
