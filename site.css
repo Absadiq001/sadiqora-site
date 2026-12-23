@@ -195,3 +195,19 @@ p { color: var(--body); max-width: 64ch }
 .sq-vid img { width: 100%; height: 100%; object-fit: cover }
 .sq-vid::after { content: ""; position: absolute; right: 6%; bottom: 10%; width: 15%; aspect-ratio: 1; border-radius: 50%; background: var(--gold) url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23020b1c' d='M7 4v16l13-8z'/%3E%3C/svg%3E") center / 52% no-repeat }
 .sq-vid:hover::after { background-color: white }
+
+/* Future Skills */
+.skills details { border-top: 1px solid #ccc5b2; scroll-margin-top: 16px }
+.skills details:last-child { border-bottom: 1px solid #ccc5b2 }
+.skills summary { display: flex; gap: 14px; justify-content: space-between; align-items: center; padding: 17px 0; cursor: pointer; font: 650 1.15rem/1.4 var(--heading); list-style: none }
+.skills summary::-webkit-details-marker { display: none }
+.skills summary::after { content: "+"; color: var(--ochre); font-size: 1.5rem }
+.skills details[open] summary::after { content: "−" }
+.skills summary:hover { color: var(--ochre) }
+.skills p { margin-bottom: 16px }
+.skills strong { color: var(--ochre) }
+#check label { font-weight: 600; font-size: .95rem }
+#check select { display: block; margin-top: 8px; padding: 12px 8px; width: 100%; border-radius: 8px; border: 1px solid #697589; background: white; font-weight: 400; font-size: 1rem }
+#check .actions { margin-top: 24px }
+.reset { background: transparent; border: 0; text-decoration: underline; padding: 10px }
+#suggestion { margin-top: 24px; padding: 20px; background: var(--cream); border-left: 4px solid var(--gold) }
