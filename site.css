@@ -144,7 +144,7 @@ p { color: var(--body); max-width: 64ch }
 }
 
 [hidden] { display: none !important }
-.home h1 { font-size: clamp(1.95rem, 8.25vw, 3.5rem); line-height: 1.12 }
+.home h1 { max-width: none; font-size: clamp(1.75rem, 8.1vw, 3.5rem); line-height: 1.12 }
 .home h1 span { display: block }
 .home .wrap { gap: 22px; padding-bottom: 32px }
 .strata, .book-art { height: auto; margin-inline: auto; width: min(100%, 390px) }
@@ -153,7 +153,7 @@ p { color: var(--body); max-width: 64ch }
 .home .sq-gold span { font-size: 1.25em; line-height: 1 }
 .routes { display: grid; gap: 16px }
 .route { position: relative; color: inherit; text-decoration: none; transition: transform .2s, border-color .2s; padding: 22px }
-.route::after { position: absolute; top: 18px; right: 20px; content: "↗"; font-size: 1.3rem; color: var(--ochre) }
+.route::after { position: absolute; top: 18px; right: 20px; content: "→"; font-size: 1.3rem; transform: rotate(-45deg); color: var(--ochre) }
 .route:hover { transform: translateY(-4px); border-color: var(--gold) }
 .route svg { color: var(--ochre); margin-bottom: 22px }
 .route p { font-size: .9375rem; line-height: 1.55; margin-top: 10px }
@@ -171,7 +171,7 @@ p { color: var(--body); max-width: 64ch }
 }
 @media (min-width: 760px) {
   .home > .wrap:has(> :nth-child(2)) { grid-template-columns: 56% 42%; gap: 2%; padding-block: 44px 56px }
-  .home h1 { font-size: clamp(2rem, 4.72vw, 3.75rem) }
+  .home h1 { font-size: clamp(2rem, 4.45vw, 3.55rem) }
   .strata { width: 100% }
   .home p { max-width: 48ch }
   .routes { grid-template-columns: repeat(3, 1fr) }
@@ -180,3 +180,18 @@ p { color: var(--body); max-width: 64ch }
   .routes { grid-template-columns: repeat(5, 1fr) }
   .home .actions a { font-size: 1rem; padding-inline: 23px }
 }
+
+/* Video library */
+.filters { display: flex; flex-wrap: wrap; gap: 10px; scroll-margin-top: 16px }
+.filters button { padding: 8px 18px; min-height: 44px; font-weight: 600; border-radius: 30px; border: 1px solid #887f6f; background: white }
+.filters button[aria-pressed="true"] { background: var(--ink); color: white; border-color: var(--ink) }
+.filters button:hover { box-shadow: inset 0 0 0 2px var(--gold) }
+#video-count { font-size: .95rem }
+[data-videos] { row-gap: 44px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)) }
+.video { gap: 10px; scroll-margin-top: 18px }
+.video a { color: var(--ochre); font-size: .9375rem; font-weight: 600 }
+.sq-vid, .video iframe { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; border: 0; border-radius: 16px; padding: 0; margin-bottom: 8px; background: var(--ink) }
+.video iframe.short { aspect-ratio: 9/16; max-width: 320px }
+.sq-vid img { width: 100%; height: 100%; object-fit: cover }
+.sq-vid::after { content: ""; position: absolute; right: 6%; bottom: 10%; width: 15%; aspect-ratio: 1; border-radius: 50%; background: var(--gold) url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23020b1c' d='M7 4v16l13-8z'/%3E%3C/svg%3E") center / 52% no-repeat }
+.sq-vid:hover::after { background-color: white }
