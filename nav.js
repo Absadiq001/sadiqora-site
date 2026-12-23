@@ -5,6 +5,7 @@
     ["Research Desk", "/research-desk.html"],
     ["Future Skills", "/future-skills.html"],
     ["Exam Prep", "/exam-prep.html"],
+    ["Sadiqora CBT", "/cbt.html"],
     ["Videos", "/videos.html"],
     ["The Circle", "/circle.html"],
     ["Books", "/books.html"]
