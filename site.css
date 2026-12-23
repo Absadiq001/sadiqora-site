@@ -137,7 +137,7 @@ p { color: var(--body); max-width: 64ch }
 .callout h2 { font-size: clamp(1.75rem, 3vw, 2.375rem) }
 .steps { padding: 0; margin: 0; list-style: none; counter-reset: item }
 .steps li { display: flex; gap: 20px; border-top: 1px solid #d9d2be; padding: 18px 0; counter-increment: item }
-.steps li::before { content: counter(item, decimal-leading-zero); color: var(--ochre); font: 700 1.1rem/1.5 var(--heading) }
+.steps li::before { flex: none; content: counter(item, decimal-leading-zero); color: var(--ochre); font: 700 1.1rem/1.5 var(--heading) }
 @media (min-width: 760px) {
   .hero > .wrap:has(> :nth-child(2)) { grid-template-columns: 1.55fr 1fr; gap: 5% }
   .split { grid-template-columns: 1fr 1.2fr; gap: 6% }
@@ -235,7 +235,7 @@ p { color: var(--body); max-width: 64ch }
   #timetable { width: 100%; margin: 0; padding: 0; border: none; display: block }
   #timetable p { color: black; margin: 12pt 0; max-width: none }
   #timetable th, #timetable td { padding: 5pt; font-size: 10pt; border-color: black }
-  #timetable td { height: 15mm }
+  #timetable td { height: 20mm }
   #timetable h2 { font-size: 21pt }
 }
 
