@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sadiqora CBT | WAEC, NECO and JAMB practice tests</title>
+<meta name="description" content="Take timed WAEC, NECO and JAMB practice tests, check your answers with explanations and track your progress on this device.">
+<link rel="canonical" href="https://sadiqora-site.vercel.app/cbt.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sadiqora Innovations">
+<meta property="og:title" content="Sadiqora CBT | WAEC, NECO and JAMB practice tests">
+<meta property="og:description" content="Take timed WAEC, NECO and JAMB practice tests, check your answers with explanations and track your progress on this device.">
+<meta property="og:url" content="https://sadiqora-site.vercel.app/cbt.html">
+<meta property="og:image" content="https://sadiqora-site.vercel.app/images/og-cbt.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sadiqora CBT · Practice tests">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sadiqora CBT | WAEC, NECO and JAMB practice tests">
+<meta name="twitter:description" content="Take timed WAEC, NECO and JAMB practice tests, check your answers with explanations and track your progress on this device.">
+<meta name="twitter:image" content="https://sadiqora-site.vercel.app/images/og-cbt.png">
+<meta name="twitter:image:alt" content="Sadiqora CBT · Practice tests">
+<meta name="theme-color" content="#020B1C">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/inter.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/space-grotesk.woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sadiqora-site.vercel.app/#organization",
+      "name": "Sadiqora Innovations",
+      "url": "https://sadiqora-site.vercel.app/",
+      "logo": "https://sadiqora-site.vercel.app/images/sadiqora-mark.png",
+      "email": "sadiqorahelpdesk@gmail.com",
+      "sameAs": [
+        "https://youtube.com/@sadiqora"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sadiqora-site.vercel.app/#person",
+      "name": "Abubakar Sadiq Musa",
+      "jobTitle": "Geophysicist and researcher",
+      "url": "https://sadiqora-site.vercel.app/#about",
+      "image": "https://sadiqora-site.vercel.app/images/abubakar.jpg",
+      "sameAs": [
+        "https://linkedin.com/in/absadiq"
+      ],
+      "worksFor": {
+        "@id": "https://sadiqora-site.vercel.app/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sadiqora-site.vercel.app/#website",
+      "name": "Sadiqora Innovations",
+      "url": "https://sadiqora-site.vercel.app/",
+      "publisher": {
+        "@id": "https://sadiqora-site.vercel.app/#organization"
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/cbt/style.css">
+<script src="/nav.js" defer></script>
+<script type="module" src="/cbt/app.js"></script>
+</head>
+<body class="cbt">
+<header data-sq-nav></header>
+<main id="main">
+  <div id="intro" class="dark">
+    <div class="wrap lead">
+      <div>
+        <h1>Sadiqora <span class="accent">CBT</span></h1>
+        <p>Practise for WAEC, NECO and JAMB with timed questions, instant scores and worked answers.</p>
+      </div>
+      <img src="/images/cbt-study.svg" width="390" height="204" alt="">
+    </div>
+    <nav class="wrap switches" aria-label="CBT">
+      <button data-action="setup" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10M4 4v16h16v-8M9 15l1-4 9-9 3 3-9 9z"/></svg>Practice</button>
+      <button data-action="progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></svg>My progress</button>
+    </nav>
+  </div>
+  <div id="notice" class="wrap" role="status" hidden></div>
+  <div id="view" tabindex="-1">
+    <div class="wrap loading">
+      <p>Loading practice questions…</p>
+      <noscript>Enable JavaScript to take a test or <a href="/exam-prep.html">visit the study guide</a>.</noscript>
+    </div>
+  </div>
+  <p id="alerts" role="status" class="sr-only"></p>
+  <dialog id="confirm" aria-labelledby="confirm-title"></dialog>
+</main>
+</body>
+</html>

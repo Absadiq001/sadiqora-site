@@ -14,13 +14,30 @@ Run `python3 -m http.server 4173 --bind 127.0.0.1` in the repository root. Open 
 | `research-desk.html` | Six services, process, integrity rule and contact options |
 | `future-skills.html`, `assessment.js` | Two exercise collections and a browser-only self-assessment |
 | `exam-prep.html` | SS3 study guide and printable weekly timetable |
+| `cbt.html`, `cbt/` | Computer-based practice, worked answers and local performance history |
 | `videos.html`, `videos.js`, `videos.json` | Filterable video library and Home video strip |
 | `circle.html`, `books.html`, `404.html` | Mentorship, book update requests and missing pages |
 | `nav.js`, `site.css` | Shared header, menu, footer, contact links, analytics and styles |
 | `testimonials.js`, `testimonials.json` | Optional Home quotes. The empty array hides the section. |
 | `images/`, `fonts/` | Original mark and portrait, illustrations, share cards, video covers and locally hosted fonts with licences |
-| `robots.txt`, `sitemap.xml` | Search crawler instructions and seven public URLs |
+| `robots.txt`, `sitemap.xml` | Search crawler instructions and eight public URLs |
 | [30-day plan](docs/30-day-plan.md), [roadmap](docs/roadmap.md) | Proposed publishing schedule and longer-term ideas |
+
+## Sadiqora CBT
+
+Open `/cbt.html` from the local server. The initial bank contains 180 original, unofficial practice questions. WAEC, NECO and JAMB each have ten questions in each of Mathematics, English, Biology, Chemistry, Physics and Economics. These short practice sets do not reproduce full exam papers or official scoring systems.
+
+- Choose five or ten questions. Pick a time limit or choose **Untimed**. Every attempt shuffles the questions and options. The timer uses the device clock and keeps running away from the page. An expired attempt is marked as soon as the page runs again.
+- Each correct answer earns one mark. A wrong or skipped answer earns zero. The score is the rounded percentage correct. **Retry missed** starts a separate attempt with only the incorrect and skipped questions and a proportionate time limit rounded up to a whole minute.
+- **My progress** includes retries. Accuracy is total correct divided by total attempted questions including skips. The chart shows up to eight recent results in the current filters. Topic rows show correct answers over total questions, starting with the lowest accuracy.
+- The current attempt and latest 50 completed tests are stored under `sadiqora-cbt-v1` in localStorage. Results are shared by anyone using the same browser profile and site origin. There is no account or cross-device sync. **Clear history** removes all completed tests after confirmation. When storage is blocked, the page warns the learner and keeps results in memory for this visit.
+- The answer key ships with the site. Use this for self-study only. Question choices and scores are marked locally.
+
+### Maintaining questions
+
+In `cbt/questions.js`, append a row in the matching exam and subject group. Each row contains a unique stable ID, topic, question, correct answer, three distinct wrong choices and an explanation, in that order. Write the explanation without option letters because the order changes. Keep existing IDs and choice positions stable so older reviews still match. Have a subject teacher check new questions and answers before publication.
+
+Run `node --test tests/cbt.test.mjs` with Node.js 22.18 or newer. For a browser check, select a five-question test, flag one question, answer some and reload. Check that the timer and answers persist. Submit, inspect the explanations, retry missed items, filter history and clear it. Let a timed attempt expire once with the submission dialog open.
 
 ## Adding a video
 
