@@ -238,3 +238,11 @@ p { color: var(--body); max-width: 64ch }
   #timetable td { height: 15mm }
   #timetable h2 { font-size: 21pt }
 }
+
+/* Reserve room for the first row while the catalogue is loading. */
+#library { min-height: 420px; align-content: start }
+#library .filters { min-height: 44px }
+#video-count { min-height: 1.6em }
+@media (max-width: 550px) {
+  #library .filters { min-height: 98px }
+}
