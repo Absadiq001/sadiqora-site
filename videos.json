@@ -1,0 +1,106 @@
+{
+  "categories": [
+    "Geoscience",
+    "Future Skills",
+    "Exam Prep"
+  ],
+  "videos": [
+    {
+      "title": "Relative Dating in Geology Explained",
+      "youtubeId": "VgNdEnlrpFw",
+      "category": "Geoscience",
+      "description": "Principles and examples of relative dating.",
+      "order": 10,
+      "thumbnail": "/images/videos/VgNdEnlrpFw.png"
+    },
+    {
+      "title": "Principle of Superposition",
+      "youtubeId": "HOD4vom8H0M",
+      "category": "Geoscience",
+      "description": "A core geology principle in one short video.",
+      "order": 20,
+      "thumbnail": "/images/videos/HOD4vom8H0M.png"
+    },
+    {
+      "title": "Your Degree Isn’t Enough in 2026",
+      "youtubeId": "YiK9Se2oZZc",
+      "category": "Future Skills",
+      "description": "Why skills and AI matter alongside your degree.",
+      "order": 30,
+      "short": true,
+      "thumbnail": "/images/videos/YiK9Se2oZZc.png"
+    },
+    {
+      "title": "Tips for Effective Presentation",
+      "youtubeId": "RQzcym4l9Qg",
+      "category": "Future Skills",
+      "description": "Quick tips for presenting with confidence.",
+      "order": 40,
+      "short": true,
+      "thumbnail": "/images/videos/RQzcym4l9Qg.png"
+    },
+    {
+      "title": "Introduction to Geology",
+      "youtubeId": "qNiOXc6pSBQ",
+      "category": "Geoscience",
+      "description": "A clear starting point for the subject.",
+      "order": 50,
+      "credit": "Professor Dave Explains",
+      "thumbnail": "/images/videos/qNiOXc6pSBQ.png"
+    },
+    {
+      "title": "Geology 1: The Science of Geology",
+      "youtubeId": "ND8Pbwg0EyY",
+      "category": "Geoscience",
+      "description": "The first lecture of a full university-style geology course.",
+      "order": 60,
+      "credit": "Earth and Space Sciences X",
+      "thumbnail": "/images/videos/ND8Pbwg0EyY.png"
+    },
+    {
+      "title": "What is Near Surface Geophysics?",
+      "youtubeId": "P3dFXhbzubI",
+      "category": "Geoscience",
+      "description": "A short, beginner-friendly look at geophysics near the surface.",
+      "order": 70,
+      "credit": "IRIS Earthquake Science",
+      "thumbnail": "/images/videos/P3dFXhbzubI.png"
+    },
+    {
+      "title": "Geophysics for Geologists",
+      "youtubeId": "07KVtwOp76A",
+      "category": "Geoscience",
+      "description": "How geophysical data fits into geological work, with an exploration focus.",
+      "order": 80,
+      "credit": "Datamine Software",
+      "thumbnail": "/images/videos/07KVtwOp76A.png"
+    },
+    {
+      "title": "How to Speak So That People Want to Listen",
+      "youtubeId": "eIho2S0ZahI",
+      "category": "Future Skills",
+      "description": "Practical advice on voice, delivery and being heard.",
+      "order": 90,
+      "credit": "TED, Julian Treasure",
+      "thumbnail": "/images/videos/eIho2S0ZahI.png"
+    },
+    {
+      "title": "Why aren’t we all Good Samaritans?",
+      "youtubeId": "r3wyCxHtGd0",
+      "category": "Future Skills",
+      "description": "Daniel Goleman, author of the book on emotional intelligence, on empathy and compassion.",
+      "order": 100,
+      "credit": "TED, Daniel Goleman",
+      "thumbnail": "/images/videos/r3wyCxHtGd0.png"
+    },
+    {
+      "title": "How to practice emotional first aid",
+      "youtubeId": "F2hc2FLOdhI",
+      "category": "Future Skills",
+      "description": "Handling rejection, failure and setbacks, which every graduate meets.",
+      "order": 110,
+      "credit": "TED, Guy Winch",
+      "thumbnail": "/images/videos/F2hc2FLOdhI.png"
+    }
+  ]
+}
