@@ -4,6 +4,8 @@ export const exams = ["WAEC", "NECO", "JAMB"];
 export const subjects = ["Mathematics", "English", "Biology", "Chemistry", "Physics", "Economics"];
 export const bank = new Map(questions.map(question => [question.id, question]));
 export const historyLimit = 50;
+export const testLengths = [5, 10];
+export const timeLimits = [3, 5, 10, 15, 20, 0];
 
 function shuffle(values) {
   const copy = [...values];
@@ -86,11 +88,16 @@ export function breakdown(tests) {
 
 export function validTest(test) {
   if (!test || !exams.includes(test.exam) || !subjects.includes(test.subject)) return false;
-  if (!Number.isSafeInteger(test.started) || !Number.isSafeInteger(test.viewed) ||
-      !Number.isInteger(test.minutes) || test.minutes < 0 ||
+  const stamp = value => Number.isSafeInteger(value) && value >= 0 && value < 8640000000000000;
+  if (!stamp(test.started) || !stamp(test.viewed) || typeof test.retry !== "boolean" ||
+      (test.finished !== undefined && (!stamp(test.finished) || test.finished < test.started ||
+        typeof test.timedOut !== "boolean")) ||
+      !Number.isInteger(test.minutes) || test.minutes < 0 || test.minutes > 20 ||
       test.deadline !== (test.minutes ? test.started + test.minutes * 60000 : null)) return false;
   if (!Array.isArray(test.items) || !test.items.length || test.items.length > 10 ||
       !Number.isInteger(test.index) || test.index < 0 || test.index >= test.items.length) return false;
+  if (!test.retry && (!testLengths.includes(test.items.length) || !timeLimits.includes(test.minutes))) return false;
+  if (new Set(test.items.map(i => i?.id)).size !== test.items.length) return false;
   return test.items.every(item => {
     const q = bank.get(item?.id);
     return q && q.exam === test.exam && q.subject === test.subject &&

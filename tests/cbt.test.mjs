@@ -72,3 +72,31 @@ test("untimed sessions submit manually, invalid saved records are rejected", () 
   assert.equal(validTest(attempt), false);
   assert.throws(() => startTest({...config, count: 99}));
 });
+
+test("reject duplicate IDs, invalid option order and damaged timestamps on restore", () => {
+  const saved = finishTest(startTest(config));
+  assert.ok(validTest(saved));
+  assert.equal(validTest({...saved, finished: "invalid"}), false);
+  const duplicate = structuredClone(saved);
+  duplicate.items[0].id = duplicate.items[1].id;
+  assert.equal(validTest(duplicate), false);
+  saved.items[0].order = [1, 2, 3, 3];
+  assert.equal(validTest(saved), false);
+});
+
+test("review keeps the shuffled answer letters and supports separate flagged and missed views", async () => {
+  const {answers} = await import("../cbt/views.js");
+  const attempt = startTest(config);
+  const item = attempt.items[0];
+  item.flagged = true;
+  item.order = [3, 2, 0, 1];
+  item.choice = 1;
+  const q = bank.get(item.id);
+  const marked = answers(attempt, "flagged");
+  assert.ok(marked.includes("D. " + q.choices[1]));
+  assert.ok(marked.includes("C. " + q.answer));
+  assert.ok(marked.includes(q.explanation));
+  item.choice = 0;
+  assert.equal((answers(attempt, "missed").match(/<article/g) ?? []).length, 4);
+  assert.equal((answers(attempt, "flagged").match(/<article/g) ?? []).length, 1);
+});

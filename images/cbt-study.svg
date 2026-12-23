@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 204" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="0" x2=".8" y2="1"><stop stop-color="#fff0a8"/><stop offset=".5" stop-color="#f5c563"/><stop offset="1" stop-color="#b37c30"/></linearGradient>
+    <linearGradient id="spine" x2=".2" y2="1"><stop stop-color="#4f92a2"/><stop offset="1" stop-color="#216276"/></linearGradient>
+    <linearGradient id="leaf" x2="0" y2="1"><stop stop-color="#d3c9b5"/><stop offset=".55" stop-color="#fff9ea"/><stop offset="1" stop-color="#efe7d2"/></linearGradient>
+    <pattern id="ticks" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".9" fill="#809bb9" opacity=".44"/></pattern>
+    <path id="spark" d="M0-8Q1-1 8 0Q1 1 0 8Q-1 1-8 0Q-1-1 0-8" fill="#f7d381"/>
+    <path id="tick" d="M0-36v5M0 36v-5M-36 0h5M36 0h-5" stroke="#142a43" stroke-width="2.7"/>
+  </defs>
+  <ellipse cx="205" cy="182" rx="162" ry="11" fill="#000715"/>
+  <path d="M24 40h342v119H24z" fill="url(#ticks)"/>
+  <path d="M57 150C18 121 69 63 151 40s180-14 196 11c26 41-85 116-175 127" stroke="#7594ab" opacity=".55" stroke-dasharray="4 6"/>
+  <use href="#spark" x="76" y="71"/><use href="#spark" x="192" y="21"/><use href="#spark" x="346" y="96"/><use href="#spark" transform="translate(35 124) scale(.62)"/>
+  <g stroke="#051329" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(10 239 101)">
+      <rect x="182" y="26" width="110" height="139" rx="9" fill="#32556b"/>
+      <rect x="177" y="26" width="110" height="139" rx="9" fill="#508c9d"/>
+      <rect x="185" y="34" width="94" height="121" rx="4" fill="#fff9e9"/>
+      <path d="M218 29a13 13 0 0 1 26 0h9v12h-45V29z" fill="url(#metal)"/>
+      <circle cx="231" cy="26" r="3" fill="#142a43"/>
+      <path d="M201 55h58" stroke-width="4"/>
+      <path d="M226 76h33m-33 24h33m-33 24h33" stroke="#7493a3" stroke-width="3"/>
+      <path d="M199 69h13v13h-13zm0 24h13v13h-13zm0 24h13v13h-13z" stroke="#628d9a" stroke-width="1.5"/>
+      <path d="m201 73 5 5 10-13m-15 33 5 5 10-13" stroke="#147069" stroke-width="3"/>
+    </g>
+    <g transform="rotate(-5 162 153)">
+      <path d="M247 142H104q-14 0-14 16t14 16h143q-7-16 0-32Z" fill="url(#leaf)"/>
+      <path d="M249 141H101q-13 0-13 17t13 17h148" stroke="#4496a5" stroke-width="6"/>
+      <path d="M112 152h130m-140 12h140" stroke="#c3ac83" stroke-width="1.5"/>
+      <path d="M200 143v33H97q-14-2-13-17 0-16 13-16Z" fill="url(#spine)"/>
+      <path d="M102 146v27m7-27v27m72-27v27m7-27v27" stroke="#e7b963" stroke-width="3"/>
+      <path d="M91 149h101" stroke="#96c4c7" stroke-width="1.5"/>
+    </g>
+    <g transform="rotate(4 161 123)">
+      <path d="M83 109h144q13 0 13 14t-13 14H83q8-14 0-28Z" fill="url(#leaf)"/>
+      <path d="M81 108h146q15 0 15 15t-15 15H81" stroke="#efb857" stroke-width="5"/>
+      <path d="M92 118h138m-137 9h137" stroke="#c3ac83" stroke-width="1.5"/>
+      <path d="M145 121v28l9-7 8 7v-28" fill="#d67448"/>
+    </g>
+    <g transform="translate(140 72) rotate(-12)">
+      <path d="M-7-44v-13H7v13m26 6 6-8 9 9-9 8" fill="#688396"/>
+      <rect x="-13" y="-62" width="26" height="10" rx="3" fill="url(#metal)"/>
+      <circle cx="4" cy="4" r="49" fill="#9e6320"/>
+      <circle r="49" fill="url(#metal)"/>
+      <circle r="40" fill="#fff9e9"/>
+      <path d="M0 0V-29A29 29 0 0 1 28 7Z" fill="#ffd780" stroke="none"/>
+      <use href="#tick"/><use href="#tick" transform="rotate(30)"/><use href="#tick" transform="rotate(60)"/>
+      <path d="M-19-14 0 0l19-21" stroke-width="4.5"/>
+      <path d="M0 0 15 19" stroke="#c26240"/>
+      <circle r="4" fill="#e3b34c"/>
+    </g>
+    <g transform="translate(324 49) rotate(34)">
+      <rect x="-9" y="-8" width="18" height="23" rx="5" fill="#e89071"/>
+      <path d="M-9 12H9v117l-9 24-9-24z" fill="#f5d2a0"/>
+      <path d="M-9 12H9v117l-5-3-4 3-4-3-5 3Z" fill="url(#metal)"/>
+      <path d="M-4 17v105" stroke="#fff0a8" stroke-width="3"/>
+      <path d="M5 17v106" stroke="#b27126" stroke-width="2"/>
+      <path d="M-9 5H9v11H-9Z" fill="#94b8c0"/>
+      <path d="M-3 145h6l-3 8z" fill="#081932"/>
+    </g>
+  </g>
+</svg>
